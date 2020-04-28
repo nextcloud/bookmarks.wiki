@@ -4,6 +4,8 @@
   * [ ] Edit tags
   * [ ] Edit notes
   * [ ] Edit title
+* [ ] Rename a tag
+* [ ] Delete a tag
 * [ ] Create a folder
   * [ ] Edit title
 * [ ] Move bookmark
