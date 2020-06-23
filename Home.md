@@ -1,6 +1,5 @@
 # Welcome to the bookmarks wiki!
 
-hackerone https://hackerone.com/juno_hacker
 
 ## Companion services to consider...
 
