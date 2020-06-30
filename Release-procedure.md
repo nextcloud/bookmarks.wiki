@@ -1,9 +1,9 @@
 1. Assemble CHANGELOG and determine new version number
 2. Bump version of
-  * package.json
-  * info.xml
-  * service-worker.js
-  * Makefile
+    * package.json
+    * info.xml
+    * service-worker.js
+    * Makefile
 3. run `make && make appstore`
 4. Commit and tag changes as `vx.x.x`
 5. `git push && git push --tags`
