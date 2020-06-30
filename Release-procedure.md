@@ -1,3 +1,4 @@
+0. Pass Acceptance tests: https://github.com/nextcloud/bookmarks/wiki/Acceptance-testing
 1. Assemble CHANGELOG and determine new version number
 2. Bump version of
     * package.json
