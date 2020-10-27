@@ -3,7 +3,6 @@
 2. Bump version of
     * package.json
     * info.xml
-    * service-worker.js
     * Makefile
 3. run `make && make appstore`
 4. Commit and tag changes as `vx.x.x`
