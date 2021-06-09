@@ -3,6 +3,7 @@
   * [ ] Edit tags
   * [ ] Edit notes
   * [ ] Edit title
+* [ ] Add same URL in different folder
 * [ ] Rename a tag
 * [ ] Delete a tag
 * [ ] Create a folder
