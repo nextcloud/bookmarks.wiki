@@ -1,4 +1,3 @@
-* [ ] Migrates all data correctly from old version
 * [ ] Create a bookmark
   * [ ] Edit URL
   * [ ] Edit tags
