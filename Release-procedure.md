@@ -4,7 +4,7 @@
     * package.json
     * info.xml
     * Makefile
-3. run `make && make appstore`
+3. run `make clean && make && make appstore occ=/path/to/nextcloud/occ`
 4. Commit and tag changes as `vx.x.x`
 5. `git push && git push --tags`
 6. Wait for CI to pass
